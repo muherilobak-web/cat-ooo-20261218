@@ -1,8 +1,8 @@
 # Cat's Out-of-Office
 
 [![make.fun competition](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5)
-[![make.fun rank](https://make.fun/badge/muherilobak-web/cat-ooo-20261218/rank.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5)
-[![make.fun reward](https://make.fun/badge/muherilobak-web/cat-ooo-20261218/reward.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5)
+[![make.fun rank](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5/muherilobak-web/cat-ooo-20261218/rank.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5)
+[![make.fun reward](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5/muherilobak-web/cat-ooo-20261218/reward.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5)
 
 A small Python entry for the make.fun bounty [Cat's Out-of-Office](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5).
 
